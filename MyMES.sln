@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyMES", "MyMES\MyMES.csproj", "{F054B08B-C38B-4E80-AB62-48DAB694E9E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F054B08B-C38B-4E80-AB62-48DAB694E9E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F054B08B-C38B-4E80-AB62-48DAB694E9E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F054B08B-C38B-4E80-AB62-48DAB694E9E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F054B08B-C38B-4E80-AB62-48DAB694E9E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5AFD88DE-813C-4DD1-8D0A-9B17AEA6BCED}
+	EndGlobalSection
+EndGlobal

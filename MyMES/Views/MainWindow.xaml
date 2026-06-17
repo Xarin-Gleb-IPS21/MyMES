@@ -1,0 +1,26 @@
+﻿<Window x:Class="MyMES.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Диспетчерская MES" Height="450" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Управление производством" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center" Orientation="Vertical">
+            <Button Content="Сформировать расписание" Click="GenerateSchedule_Click" Width="250" Height="50" FontSize="16" Margin="0,5"/>
+            <Button Content="Показать расписание" Click="ShowSchedule_Click" Width="250" Height="50" FontSize="16" Margin="0,5"/>
+            <Button Content="Показать дашборд (OEE)" Click="ShowDashboard_Click" Width="250" Height="50" FontSize="16" Margin="0,5"/>
+            <Button Content="Добавить тестовые данные" Click="AddTestData_Click" Width="250" Height="50" FontSize="16" Margin="0,5"/>
+        </StackPanel>
+
+        <StatusBar Grid.Row="2">
+            <StatusBarItem Content="Готово" x:Name="StatusBarItem"/>
+        </StatusBar>
+    </Grid>
+</Window>
